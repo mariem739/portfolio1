@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056) -->
+<html dir="ltr" lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mariem Ayari Direct-response Copywriter | Dark Premium Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+ :root{
+  --bg:#08080A;
+  --bg-2:#0F0F0F;
+  --card:#131314;
+  --card-2:#1A1A1C;
+  --line:#232326;
+  --line-2:#2A2A2E;
+  --ink:#F5F1E8;
+  --muted:#9A9590;
+  --muted2:#6E6A66;
+  --gold:#C9A86A;
+  --gold-2:#E8D5B0;
+  --gold-soft:rgba(201,168,106,0.12);
+  --teal:#7EB8B5;
+ }
+ *{box-sizing:border-box}
+ html{scroll-behavior:smooth}
+ body{
+  margin:0;
+  background: var(--bg);
+  color:var(--ink);
+  font-family:'Inter', system-ui, sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+ }
+ a{color:inherit; text-decoration:none}
+ /* NAV */
+ .nav{
+  position:sticky; top:0; z-index:50;
+  background: rgba(8,8,10,0.72);
+  backdrop-filter: blur(14px);
+  border-bottom:1px solid var(--line);
+ }
+ .nav-inner{
+  max-width:1280px; margin:0 auto; padding:14px 24px;
+  display:flex; align-items:center; justify-content:space-between; gap:20px;
+ }
+ .brand{display:flex; align-items:center; gap:14px}
+ .brand-mark{
+  width:38px; height:38px; border-radius:10px; 
+  background: linear-gradient(135deg, var(--gold) 0%, #8B734A 100%);
+  color:#0A0A0A; display:grid; place-items:center;
+  font-family:'Cormorant Garamond', serif; font-weight:600; font-size:15px;
+ }
+ .brand-name{font-size:13px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink)}
+ .brand-sub{font-size:11px; color:var(--muted); letter-spacing:0.12em; text-transform:uppercase}
+ .nav-links{display:flex; gap:26px; font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted)}
+ .nav-links a:hover{color:var(--gold)}
+ .nav-cta{
+  font-size:11px; letter-spacing:0.14em; text-transform:uppercase; font-weight:600;
+  border:1px solid rgba(201,168,106,0.35); color:var(--gold-2);
+  padding:10px 18px; border-radius:999px;
+  background: rgba(201,168,106,0.08);
+ }
+ .nav-cta:hover{background:var(--gold); color:#0A0A0A; border-color:var(--gold)}
+ /* HERO - DARK PREMIUM */
+ .hero-wrap{
+  max-width:1280px; margin:0 auto; padding:42px 24px 0;
+ }
+ .hero{
+  background: linear-gradient(180deg, #121212 0%, #0F0F0F 100%);
+  border:1px solid var(--line);
+  border-radius:28px;
+  overflow:hidden;
+  display:grid; grid-template-columns: 1.05fr 0.95fr;
+  position:relative;
+ }
+ @media(max-width:980px){ .hero{grid-template-columns:1fr} }
+ .hero::before{
+  content:""; position:absolute; inset:0;
+  background:
+   radial-gradient(600px 400px at 75% 0%, rgba(201,168,106,0.10), transparent 60%),
+   radial-gradient(500px 500px at 0% 100%, rgba(126,184,181,0.06), transparent 60%);
+  pointer-events:none;
+ }
+ .hero-left{padding:44px 36px 36px; position:relative; z-index:1}
+ .hero-right{
+  padding:36px 36px 36px; 
+  border-left:1px solid var(--line);
+  background: radial-gradient(420px 420px at 50% 0%, rgba(201,168,106,0.07), transparent 70%);
+  position:relative; z-index:1;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+ }
+ @media(max-width:980px){ .hero-right{border-left:none; border-top:1px solid var(--line)} }
+ .eyebrow{
+  display:inline-flex; align-items:center; gap:10px;
+  font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-2);
+  border:1px solid rgba(201,168,106,0.22); background: rgba(201,168,106,0.08);
+  padding:8px 12px; border-radius:999px;
+ }
+ .eyebrow-dot{width:6px; height:6px; background:#C9A86A; border-radius:50%; box-shadow:0 0 0 4px rgba(201,168,106,0.15)}
+ .hero h1{
+  font-family:'Cormorant Garamond', serif;
+  font-size: clamp(34px, 4.6vw, 52px);
+  line-height:0.95; font-weight:300; letter-spacing:-0.03em; margin:18px 0 14px;
+  color:var(--ink);
+ }
+ .hero h1 em{font-weight:300; font-style:italic; color:var(--gold); font-family:'Cormorant Garamond', serif}
+ .hero h1 i{font-style:italic; color:var(--teal); font-weight:300}
+ .hero-lead{font-size:15.5px; line-height:1.7; color:#C8C3BC; max-width:520px; font-weight:300}
+ .hero-lead strong{color:var(--ink); font-weight:500}
+ /* PHOTO */
+ .photo-frame{
+  position:relative; width:220px; height:220px;
+ }
+ .photo-ring{
+  position:absolute; inset:-8px; border:1px solid rgba(201,168,106,0.22); border-radius:28px;
+  transform: rotate(2deg);
+ }
+ .photo-ring2{
+  position:absolute; inset:-14px; border:1px solid rgba(201,168,106,0.08); border-radius:32px;
+  transform: rotate(-1deg);
+ }
+ .photo{
+  width:220px; height:220px; border-radius:24px; overflow:hidden;
+  background: linear-gradient(135deg, #1A1A1C 0%, #0F0F0F 100%);
+  border:1px solid var(--line-2);
+  position:relative;
+  display:grid; place-items:center;
+ }
+ .photo img{width:100%; height:100%; object-fit:cover; display:block}
+ .photo-placeholder{
+  text-align:center; padding:20px;
+ }
+ .photo-initials{
+  width:72px; height:72px; border-radius:50%; background:var(--gold); color:#0A0A0A;
+  display:grid; place-items:center; font-family:'Cormorant Garamond', serif; font-weight:600; font-size:22px; margin:0 auto 14px;
+ }
+ .photo-placeholder p{margin:0; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); line-height:1.5}
+ .photo-placeholder span{color:var(--gold-2)}
+ .photo-caption{
+  margin-top:18px; text-align:center;
+ }
+ .photo-name{font-family:'Cormorant Garamond', serif; font-size:20px; font-weight:500; color:var(--ink); letter-spacing:-0.01em}
+ .photo-role{font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-top:4px}
+ .photo-bio{font-size:12.5px; color:var(--muted); margin-top:10px; text-align:center; line-height:1.6; max-width:280px}
+ .hero-stats{
+  display:flex; gap:10px; margin-top:22px; flex-wrap:wrap;
+ }
+ .stat{
+  background: rgba(255,255,255,0.04); border:1px solid var(--line); padding:12px 14px; border-radius:14px; min-width:110px;
+ }
+ .stat-num{font-family:'Cormorant Garamond', serif; font-size:22px; line-height:1; color:var(--gold)}
+ .stat-label{font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); margin-top:4px}
+ .hero-actions{display:flex; gap:10px; margin-top:22px; flex-wrap:wrap}
+ .btn-gold{
+  background:var(--gold); color:#0A0A0A; padding:12px 20px; border-radius:999px;
+  font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; border:none; cursor:pointer;
+ }
+ .btn-gold:hover{background:var(--gold-2)}
+ .btn-outline{
+  border:1px solid var(--line-2); color:var(--ink); padding:12px 20px; border-radius:999px;
+  font-size:11px; letter-spacing:0.12em; text-transform:uppercase; background: rgba(255,255,255,0.03);
+ }
+ .btn-outline:hover{border-color:rgba(201,168,106,0.35); color:var(--gold-2)}
+ .verbatim{
+  margin-top:18px; display:flex; gap:10px; align-items:flex-start;
+  background: rgba(201,168,106,0.07); border:1px solid rgba(201,168,106,0.15);
+  padding:12px 14px; border-radius:12px; font-size:12px; line-height:1.5; color:#C8B99A;
+ }
+ /* TOC */
+ .toc-wrap{max-width:1280px; margin:0 auto; padding:20px 24px 0}
+ .toc{
+  display:flex; gap:10px; overflow:auto; padding:14px 0; scrollbar-width:none;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+ }
+ .toc::-webkit-scrollbar{display:none}
+ .toc a{
+  white-space:nowrap; font-size:11px; letter-spacing:0.08em; text-transform:uppercase;
+  background:var(--card); border:1px solid var(--line); padding:10px 14px; border-radius:999px; color:var(--muted);
+ }
+ .toc a:hover{color:var(--gold-2); border-color:rgba(201,168,106,0.35); background:rgba(201,168,106,0.06)}
+ /* PROJECTS */
+ .projects{max-width:1280px; margin:0 auto; padding:28px 24px 0}
+ .section-label{
+  display:flex; align-items:center; gap:16px; margin-bottom:20px;
+ }
+ .section-label span{font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted)}
+ .section-label::before{content:""; width:28px; height:1px; background:var(--gold); opacity:0.5}
+ .section-label::after{content:""; height:1px; flex:1; background:var(--line)}
+ .project{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px; overflow:hidden;
+  display:grid; grid-template-columns: 360px 1fr; margin-bottom:22px;
+  position:relative;
+ }
+ @media(max-width:980px){ .project{grid-template-columns:1fr} }
+ .project-side{
+  padding:28px 26px; border-right:1px solid var(--line); background: linear-gradient(180deg, #141415 0%, #0F0F10 100%);
+  position:relative;
+ }
+ @media(max-width:980px){ .project-side{border-right:none; border-bottom:1px solid var(--line)} }
+ .project-number{
+  font-family:'Cormorant Garamond', serif; font-size:48px; font-weight:300; line-height:1;
+  color:transparent; -webkit-text-stroke:1px rgba(201,168,106,0.35); 
+ }
+ .project-brand{margin-top:10px; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:var(--muted)}
+ .project-brand strong{color:var(--gold-2); letter-spacing:0.12em}
+ .project-title{
+  font-family:'Cormorant Garamond', serif; font-size:26px; line-height:1.1; font-weight:400; margin:8px 0 8px; color:var(--ink);
+ }
+ .project-product{font-size:12.5px; color:var(--muted); line-height:1.5}
+ .project-tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+ .tag{
+  font-size:10px; letter-spacing:0.08em; text-transform:uppercase;
+  background:rgba(255,255,255,0.04); border:1px solid var(--line); padding:6px 10px; border-radius:999px; color:var(--muted)
+ }
+ .tag.gold{background:rgba(201,168,106,0.12); border-color:rgba(201,168,106,0.22); color:var(--gold-2)}
+ .project-visual{
+  margin-top:18px; height:148px; border-radius:16px;
+  background: linear-gradient(135deg, #1A1A1C 0%, #0F0F0F 100%);
+  border:1px solid var(--line);
+  display:grid; place-items:center; position:relative; overflow:hidden;
+ }
+ .project-visual::after{
+  content:""; position:absolute; inset:0;
+  background: radial-gradient(300px 160px at 50% 0%, rgba(201,168,106,0.08), transparent 70%);
+ }
+ .visual-icon{
+  width:64px; height:64px; border-radius:16px; background:var(--card-2); border:1px solid var(--line);
+  display:grid; place-items:center; font-family:'Cormorant Garamond', serif; font-weight:600; font-size:16px; color:var(--gold);
+  letter-spacing:0.08em; position:relative; z-index:1;
+ }
+ .visual-caption{
+  position:absolute; bottom:10px; left:12px; right:12px;
+  font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted);
+  text-align:center; background:rgba(10,10,10,0.75); padding:6px 8px; border-radius:999px;
+  border:1px solid rgba(255,255,255,0.06); backdrop-filter:blur(6px); z-index:1;
+ }
+ .project-content{padding:28px 28px 22px; background: var(--card)}
+ .copy-block{margin-bottom:20px}
+ .copy-label{
+  display:inline-flex; align-items:center; gap:8px;
+  font-size:10px; letter-spacing:0.16em; text-transform:uppercase; font-weight:600;
+  color:var(--gold-2); background:rgba(201,168,106,0.10); border:1px solid rgba(201,168,106,0.18);
+  padding:6px 10px; border-radius:999px; margin-bottom:12px;
+ }
+ .copy-label.teal{color:var(--teal); background:rgba(126,184,181,0.08); border-color:rgba(126,184,181,0.18)}
+ .hooks{display:grid; gap:10px}
+ .hook{
+  background: rgba(255,255,255,0.02); border:1px solid var(--line); border-radius:14px; padding:14px 16px;
+  display:grid; grid-template-columns: 44px 1fr; gap:14px; align-items:start;
+ }
+ .hook:hover{border-color: rgba(201,168,106,0.22); background: rgba(201,168,106,0.04)}
+ .hook-num{
+  font-size:10px; letter-spacing:0.08em; text-transform:uppercase; font-weight:700;
+  background:var(--gold); color:#0A0A0A; padding:6px 0; text-align:center; border-radius:999px;
+ }
+ .hook p{margin:0; font-size:14px; line-height:1.7; color:#E8E2D6; font-family:'Noto Naskh Arabic','Inter',sans-serif}
+ .body-text{
+  background: rgba(255,255,255,0.02); border:1px solid var(--line); border-radius:14px; padding:18px 18px;
+ }
+ .body-text p{
+  margin:0 0 13px 0; font-size:14px; line-height:1.85; color:#D9D2C2; font-family:'Noto Naskh Arabic','Inter',sans-serif;
+ }
+ .body-text p:last-child{margin-bottom:0}
+ .cta-box{
+  background: linear-gradient(135deg, #C9A86A 0%, #B8965A 100%);
+  color:#0A0A0A; border-radius:14px; padding:18px 18px; position:relative; overflow:hidden;
+ }
+ .cta-box::before{content:""; position:absolute; inset:0; background: radial-gradient(400px 200px at 85% 0%, rgba(255,255,255,0.18), transparent 70%); pointer-events:none}
+ .cta-box p{margin:0; font-size:14px; line-height:1.7; color:#1A1408; position:relative; font-weight:500; font-family:'Noto Naskh Arabic','Inter',sans-serif}
+ .cta-label{font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(0,0,0,0.55); margin-bottom:8px; display:block; position:relative; font-weight:700}
+ .testimonial-placeholder{
+  margin-top:12px; border:1px dashed rgba(201,168,106,0.25); background:rgba(255,255,255,0.04);
+  padding:12px 14px; border-radius:10px; font-size:12px; color:#9A9590; font-style:italic; text-align:center;
+ }
+ /* FOOTER */
+ .footer{max-width:1280px; margin:36px auto 0; padding:0 24px 40px}
+ .footer-card{
+  background: linear-gradient(135deg, #C9A86A 0%, #B8965A 100%);
+  color:#0A0A0A; border-radius:24px; padding:36px 32px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:center; position:relative; overflow:hidden;
+ }
+ @media(max-width:860px){ .footer-card{grid-template-columns:1fr} }
+ .footer-card::after{content:""; position:absolute; width:520px; height:520px; right:-120px; top:-180px; background: radial-gradient(circle, rgba(255,255,255,0.18), transparent 68%); pointer-events:none}
+ .footer-card h2{font-family:'Cormorant Garamond', serif; font-size:34px; line-height:1.05; font-weight:400; margin:0; color:#0A0A0A}
+ .footer-card h2 em{font-style:italic; font-weight:300}
+ .footer-card p{color:rgba(10,10,10,0.65); font-size:14px; line-height:1.6; margin:12px 0 0}
+ .footer-actions{display:flex; gap:10px; margin-top:18px; flex-wrap:wrap}
+ .upload-hint{
+  margin-top:14px; font-size:11px; color:var(--muted); background:rgba(255,255,255,0.04); border:1px solid var(--line); padding:10px 12px; border-radius:10px; display:flex; gap:10px; align-items:center;
+ }
+ .is-editable{outline:1px dashed rgba(201,168,106,0.45) !important; outline-offset:3px; cursor:text; border-radius:4px}
+ .is-editable:hover{outline:1px solid rgba(201,168,106,0.8) !important; background:rgba(201,168,106,0.06) !important}
+ @media print{
+  body{background:white; color:black}
+  .nav,.toc-wrap,.hero-actions,.footer-actions,#editBar,#editToggle{display:none !important}
+  .is-editable{outline:none !important}
+ }
+</style>
+</head>
+<body>
+<nav class="nav">
+<div class="nav-inner">
+<div class="brand">
+<div class="brand-mark">MA</div>
+<div>
+<div class="brand-name">Mariem Ayari</div>
+<div class="brand-sub">Direct-response Copywriter Tunis</div>
+</div>
+</div>
+<div class="nav-links">
+<a href="#work">Selected Work</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+<div style="display:flex; gap:8px; align-items:center">
+<a class="nav-cta" href="#contact">Let’s Talk →</a>
+</div>
+</div>
+</nav>
+<div class="hero-wrap" id="about">
+<div class="hero">
+<div class="hero-left">
+<div class="eyebrow"><span class="eyebrow-dot"></span> Available for E Commerce Brands 2026</div>
+<h1>Strategic copy that <em>builds trust</em> <br>and <i>drives sales.</i></h1>
+<p class="hero-lead">
+<strong>Mariem Ayari</strong> Direct response copywriter.<br> I help E Commerce brands increase conversions with strategic, research driven copy that builds trust&nbsp;and drives sales. </p>
+<div class="hero-actions">
+<a class="btn-gold" href="#work">View Selected Work ↓</a>
+<a class="btn-outline" href="javascript:window.print()">Download PDF</a>
+</div>
+</div>
+<div class="hero-right">
+
+<div class="photo-caption">
+<div class="photo-name">Mariem Ayari</div>
+<div class="photo-role">Direct-response Copywriter</div>
+<a href="https://www.instagram.com/mariemayari93/" style="margin-top:10px; display:inline-flex; align-items:center; gap:7px; font-size:11px; letter-spacing:0.08em; color:var(--gold-2); border:1px solid rgba(201,168,106,0.22); background:rgba(201,168,106,0.08); padding:7px 12px; border-radius:999px; text-decoration:none;" target="_blank">
+<svg fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24" width="13"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="5"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1.2" stroke="none"></circle></svg>
+     @mariemayari93
+    </a>
+</div>
+</div>
+</div>
+</div>
+<div class="toc-wrap">
+<nav class="toc">
+<a href="#p1">01 veryDerm</a>
+<a href="#p2">02 Therapia Arnifort</a>
+<a href="#p3">03 Bioherbs Prominceur</a>
+<a href="#p4">04 Hydravo</a>
+<a href="#p5">05 DENTI</a>
+<a href="#p6">06 Naturalis</a>
+</nav>
+</div>
+<main class="projects" id="work">
+<div class="section-label"><span>Selected Work 6 Projects</span></div>
+<!-- PROJECT 1 -->
+<section class="project" id="p1">
+<aside class="project-side">
+<div class="project-number">01</div>
+<div class="project-brand">E-com brand: <strong>veryDerm</strong></div>
+<h2 class="project-title">Gel nettoyant | peau acnéique</h2>
+<p class="project-product">the product: Gel nettoyant | peau acnéique mousse nettoyante pharmaceutique</p>
+<div class="project-tags">
+<span class="tag gold">Pharma</span><span class="tag">Skincare</span><span class="tag">Acne prone</span>
+</div>
+<div class="project-visual">
+<div class="visual-icon">VD</div>
+<div class="visual-caption">Validé par les dermatologues · Labo L’Envolpharma</div>
+</div>
+</aside>
+<div class="project-content">
+<div class="copy-block">
+<span class="copy-label">◎ Ad Copy Hooks</span>
+<div class="hooks">
+<div class="hook"><span class="hook-num">H1</span><p dir="auto">هاو كيفاش وصلت resultat هاذي”بعد استعمال” بعد ما كنت هكا ”قبل الاستعمال” في اقل من جمعة .</p></div>
+<div class="hook"><span class="hook-num">H2</span><p dir="auto">السبب الي مخليك ما توصلش للبشرة خالية مالحبوب و مشرقة هو انك ماكش تستعمل في ال mousse nettoyante المناسبة ليك .</p></div>
+<div class="hook"><span class="hook-num">H3</span><p dir="auto">عمرك لاك بش تتمتع ببشرة خالية من les imperfections و ناعمة كانك تستعمل في ال produit الغالط</p></div>
+</div>
+</div>
+<div class="copy-block">
+<span class="copy-label teal"> Body</span>
+<div class="body-text">
+<p dir="auto">تنظف في وجهك ليل مع نهار , اما مازلت تحس بشرتك دهنية , ملتهبة و الحبوب ماشين و يكثرو .</p>
+<p dir="auto">على خاطر la peau acnéique ما تحتاجش اي تنظيف , تستحق تنظيف من الاعماق , ينحي الدهون الزايدة و بقايا ال maquillage الي يسدلك المسامات و متسببلك في حبوب اكثر .</p>
+<p dir="auto">la mousse nettoyante Veryderm pour la peau acnéique هنا يجي دور</p>
+<p dir="auto">,un produit pharmaceutique validé par les dermatologues, testé et controlé dans le laboratoire lenvolpharma,ينظف البشرة en profondeur ,</p>
+<p dir="auto">ينحي الدهون , الاوساخ و بقايا ال écran و maquillage منغير ما يخليla peau sèche .</p>
+<p dir="auto">و بفضل تركيبتو الفعالة basé essentiellement al clou de girofle "القرنفل" الي يحتوي على</p>
+<p dir="auto">مضادات اكسدة طبيعية تحمي البشرة و تناقيها بازالة الزيوت . Et LeGeranium ,un extrait vegetale الي يهدي البشرة من الالتهابات و تعطيك ريحة florale , fraiche و نضارة دايمة .</p>
+<p dir="auto">و خاطرنا عندنا الثقة في qualité du produit شعارنا هوclient satisfait ou remboursé</p>
+</div>
+</div>
+<div class="copy-block">
+<div class="cta-box">
+<span class="cta-label">CTA Call to Action</span>
+<p dir="auto">La quantité est très limite , bech t3adi commande w takhlet ala bayek khalilna les informations mte3ek fi site taht video,w tmata3 b livraison a domicile gratuite.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- PROJECT 2 -->
+<section class="project" id="p2">
+<aside class="project-side">
+<div class="project-number">02</div>
+<div class="project-brand">E-com brand: <strong>Therapia</strong></div>
+<h2 class="project-title">Arnifort | Gel crème</h2>
+<p class="project-product">the product: Arnifort | Gel creme pour douleurs articulaires et musculaire</p>
+<div class="project-tags"><span class="tag gold">Wellness</span><span class="tag">Arnica 5%</span><span class="tag">100% Naturelle</span></div>
+<div class="project-visual"><div class="visual-icon">AR</div><div class="visual-caption">Arnica 5% · 5 Huiles essentielles · Aloe Vera</div></div>
+</aside>
+<div class="project-content">
+<div class="copy-block">
+<span class="copy-label">◎ Ad copy Hooks (H1 H5)</span>
+<div class="hooks">
+<div class="hook"><span class="hook-num">H1</span><p dir="auto">تعاني من الام المفاصل و الظهر, ماعادش تعدي نهارك تشرب في المسكنات الي تهلكلك معدتك و تعبلك كبدتك</p></div>
+<div class="hook"><span class="hook-num">H2</span><p dir="auto">كانك تعاني من وجايع المفاصل و الظهر و كل تحريكة بحسابها, تبع معايا للاخر خاطر لقيتلك الحل</p></div>
+<div class="hook"><span class="hook-num">H3</span><p dir="auto">الشتاء عدك بيه جا و تبديل الطقس يحيرلك وجيعة مفاصلك, ما تخافش عندي ليك الحل الي بش يرتحك</p></div>
+<div class="hook"><span class="hook-num">H4</span><p dir="auto">شنوة هو و كيفاش ينجم يعاونك بش تتخلص من اوجاع مفاصلك ,”Arnica”عمركشي سمعت بال</p></div>
+<div class="hook"><span class="hook-num">H5</span><p dir="auto">alech nes ll kbar w les sportifs yfathlo Arnifort gel anti douleurs articulaires ala mousaknet okhra ?</p></div>
+</div>
+</div>
+<div class="copy-block">
+<span class="copy-label teal"> Body</span>
+<div class="body-text">
+<p dir="auto">وجيعة الظهر , المفاصل و les muscles ولتلك معظلة . لا تنجم ترقد , لا تترانا , لا تركز في الخدمة و حتى القعاد يتعبك .</p>
+<p dir="auto">و بلي جربت حلول ما لقيتش resultat , المسكنات مفعولهم وقتي و بطول المدة معدش تحس فرق , يتعبولك معدتك و كبدتك و قد ما خسرت فلوس على الكريمات باقي ال effet موش efficace و وجايعك متواصلة .</p>
+<p dir="auto">باش نخففولك آلامك نقدمولك gel crème Arnifort للآلام المفصلية والعضلية.</p>
+<p dir="auto">Arnifort mch ay mantouj ybi3lek awhem, b fadhl tarkibto 100% naturelle ,ce gel yhawen alik wji3tek w ya3tik resultat efficace a long terme ma3a ll este3mel ll yawmi.</p>
+<p dir="auto">يحتوي على extrait d’Arnica بنسبة 5% ، cette plante médicale تخففلك الإحساس بالألم، تقللك من les inflammations locales وتخفف لك النفاخ بعد الكدمات والالتواءات.</p>
+<p dir="auto">فيه 5 huiles essentielles naturelles اللي تساهم في ارتخاء العضلات المتشنجة، وl’aloe vera اللي يهدي البشرة، يعطي للمنتوج texture légère، سهلة الامتصاص وhydratation مدة طويلة.</p>
+<p dir="auto">فوق هذا الكل، وعلى عكس les produits اللي ريحتهم خايبة وقوية، Arnifort يعطيك une odeurfraîche et mentholée بفضل l’huile essentielle de menthe poivrée اللي فيه.</p>
+<p dir="auto">وهذا كان رأي حرفائنا والـ expérience متاعهم مع Arnifort:</p>
+<div class="testimonial-placeholder">"Show some testimonials"</div>
+</div>
+</div>
+<div class="copy-block"><div class="cta-box"><span class="cta-label">CTA</span><p dir="auto">باش تعدّي معانا commande وتكون من الـ10 لولا اللي باش ياخذو الثاني بلاش، خلّيلنا les coordonnées متاعك في site وتمتّع بـ livraison gratuite.</p></div></div>
+</div>
+</section>
+<!-- PROJECT 3 -->
+<section class="project" id="p3">
+<aside class="project-side">
+<div class="project-number">03</div>
+<div class="project-brand">E-com brand: <strong>Bioherbs</strong></div>
+<h2 class="project-title">Prominceur 3 en 1</h2>
+<p class="project-product">the product: Prominceur 90 gelules</p>
+<div class="project-tags"><span class="tag gold">Weight Mgmt</span><span class="tag">Garcinia</span><span class="tag">Konjak</span><span class="tag">Café Vert</span></div>
+<div class="project-visual"><div class="visual-icon">PB</div><div class="visual-caption">Coupe faim · Énergie &amp; Métabolisme</div></div>
+</aside>
+<div class="project-content">
+<div class="copy-block">
+<span class="copy-label">◎ Ad copy Hooks (H1 H6)</span>
+<div class="hooks">
+<div class="hook"><span class="hook-num">H1</span><p dir="auto">قداش من مرة بديت في ريجيم و بعد ما كملتش و رجعت تاكل أكثر من العادة</p></div>
+<div class="hook"><span class="hook-num">H2</span><p dir="auto">كان كل ريجيم جربتو فشل، موش خاطر ما عندكش إرادة، أما خاطرك تحارب في النتيجة موش في السبب الأصلي</p></div>
+<div class="hook"><span class="hook-num">H3</span><p dir="auto">كل وين توقف على الميزان نفسيتك تتحطم و الوزن الزايد ماشي ويطيحلك في ثيقتك في روحك</p></div>
+<div class="hook"><span class="hook-num">H4</span><p dir="auto">شنوة رايك كان نقلك اللي المشكلة موش إنك تاكل برشا، أما إنك ما تنجمش توقف و تتحكم في شهيتك</p></div>
+<div class="hook"><span class="hook-num">H5</span><p dir="auto">كل يوم تقول غدوة نبدأ الريجيم ، بعد ترى ماكلة ما تنجمش تشد روحك</p></div>
+<div class="hook"><span class="hook-num">H6</span><p dir="auto">موش لازمك تاكل أقل، لازمك توقف السبب اللي مخليك ديما ترجع لنفس العادات</p></div>
+</div>
+</div>
+<div class="copy-block">
+<span class="copy-label teal"> Body</span>
+<div class="body-text">
+<p dir="auto">اللي يخليك تبدأ و تعاود من جديد cycle موش ديما المشكلة في الإرادة... المشكلة في</p>
+<p dir="auto">قداش من مرة قلت : المرة هاذي باش نبدل</p>
+<p dir="auto">تبدأ بحماس , تدخل tetrena ,تنظم ماكلتك، تعمل effort ، أما بعد وقت ترجعلك الشهية أقوى، تولي ما تخمم كان فيلماكلة و ترجع double les kilos اللي خسرتهم.</p>
+<p dir="auto">ثيقتك في روحك ماشية و تطيح، ماعادش تختار في حوايجك، حوايجك هي اللي تختارك و ميزانك يتحكم في حياتك</p>
+<p dir="auto">. موش كيفاش تبدا challenge ال</p>
+<p dir="auto">.exceptionمن نهارك موش part كيفاش تخلي العادة الباهية تولي challenge ال</p>
+<p dir="auto">برشا يمرسوا على رواحهم ,un regime severe ,حرمان كبيرلي باش يخليك تدوم نهارين و ترجع لل point de depart.</p>
+<p dir="auto">و حتى كان لقيت نتيجة في الوزن المضاعفات على صحتك بش تكون خايبة برشا ,point de depart</p>
+<p dir="auto">فشلة في بدن و تخسر كتلة عضلية في عوض دهون ,chute de cheveux</p>
+<p dir="auto">إذاكا علاش فكرة منتوجنا تنطلق من معالجة الحالة هاذي من جذورها</p>
+<p dir="auto">توفرلك support للشبع , support للتحكم بالشهوات وsupport للenergie و metabolisme .الكلهم في gelule وحدة من Prominceur 3 en 1.</p>
+<p dir="auto">Un complement alimenetaire végétal eli ykamlk routinek w ykounlk un balnce pour votre systeme d'appetit .</p>
+<p dir="auto">30min قبل entre 2 et 4 gelulesكل يوم تاخو ,gelules 90</p>
+<p dir="auto">من الماكلة.</p>
+<p dir="auto">sa formule feha combinaison de Garcinia cambogia ,tahtwi 3ala acidehydroxycitrique (HCA)</p>
+<p dir="auto">اللي ينقصلك في الشهية و ينقص من تحويل بعض السكريات لدهون .</p>
+<p dir="auto">الـ Konjak اللي يحتوي على fibre de glucomannane اللي يكبر حجمو في المعدة دوب ما تمس الماء ويعطيك إحساس بالشبع ويسهل le transit intestinal.</p>
+<p dir="auto">Et finalement le fameux cafe vert، un fort support de metabolisme energetique و يعدل نسبة السكر في الدم.</p>
+<p dir="auto">مع نظام غذائي متكامل وموش مبني على الحرمان، Prominceur 3 en 1 يعطيك نتيجة فعالة ويخليك تخسر ميزان بطريقة صحية.</p>
+<p dir="auto">وهاذي كانت بعض نتائج حرفائنا بعد استعمال Prominceur 3 en 1:</p>
+<div class="testimonial-placeholder">"show some testimonials"</div>
+</div>
+</div>
+<div class="copy-block"><div class="cta-box"><span class="cta-label">CTA</span><p dir="auto">ابدأ رحلتك مع Prominceur 3 en 1 وخلي كل يوم يقربك من هدفك، عدي commande توّا على site واستغل التخفيض قبل ما توفى الكمية. .</p></div></div>
+</div>
+</section>
+<!-- PROJECT 4 -->
+<section class="project" id="p4">
+<aside class="project-side">
+<div class="project-number">04</div>
+<div class="project-brand"><strong>Hydravo</strong></div>
+<h2 class="project-title">Créme de massage apaisante</h2>
+<p class="project-product">Hydravo: créme de massage apaisante</p>
+<div class="project-tags"><span class="tag gold">Varices</span><span class="tag">Circulation</span><span class="tag">Ail</span></div>
+<div class="project-visual"><div class="visual-icon">HV</div><div class="visual-caption">Extrait d’ail · Menthe, Jasmin, Lavande</div></div>
+</aside>
+<div class="project-content">
+<div class="copy-block">
+<span class="copy-label">◎ AD COPY Hooks</span>
+<div class="hooks">
+<div class="hook"><span class="hook-num">H1</span><p dir="auto">ما تستناش les varices يزيدو يبينو ووجيعتهم تزيد تكبر معاك، كل نهار تأخر فيه علاجهم يصعّب أكثر.</p></div>
+<div class="hook"><span class="hook-num">H2</span><p dir="auto">تعاني من وجيعة les varices ونفاخ الساقين؟ تابع الـ vidéo هذا للآخر باش نعطيك الحل.</p></div>
+<div class="hook"><span class="hook-num">H3</span><p dir="auto">أكبر غلطة يعملوها اللي عندهم les varices إنهم يسكتوا عليها، وهذا يتكلفهم برشا.</p></div>
+</div>
+</div>
+<div class="copy-block">
+<span class="copy-label teal"> Body</span>
+<div class="body-text">
+<p dir="auto">. مش مجرد مظهر خايب، هما مشكلة صحية خطيرة les varices</p>
+<p dir="auto">بخلاف عذاب الوجيعة ونفخ الساقين، les varices ينجموا يعملولك مضاعفات كيما تجلطات الدم داخل العروق نتيجة لـ mauvaise circulation sanguine في ساقيك، ولا نزيف خارجي.</p>
+<p dir="auto">ما تنساش منظر العروق المتورمة اللي يمسلك ثيقتك في روحك ويخليك ديما تحب تغطيهم.</p>
+<p dir="auto">باش نحميّوك من هذا الكل ونرجعولك ثيقتك في روحك، اليوم نوفرولكم créme HYDRAVO.</p>
+<p dir="auto">يحتوي أساسًا على extrait de l’ail (مستخلص الثوم)، غني بـ allicin اللي يحسنلك في الدورة الدموية مع massage يومي، ويحميك من الجلطات والالتهابات اللي تتسببلك في وجايع كبيرة.</p>
+<p dir="auto">زيد على هذا الكل، ما يخليش ريحة قوية بفضل les huiles essentielles naturelles اللي فيه (ريحة menthe، jasmin، lavande).</p>
+<p dir="auto">Avec une texture légère على البشرة، اللي تخليها فيسع تمتصها وتبقى hydratée مدة طويلة.</p>
+</div>
+</div>
+<div class="copy-block"><div class="cta-box"><span class="cta-label">CTA</span><p dir="auto">الـ promo متاعنا متواصل مدة 3 ayem فقط، والكمية محدودة برشا.</p><p dir="auto" style="margin-top:8px">باش تعدّي commande، خلّيلنا les informations متاعك في site، والـ colis يوصلك للباب دار</p></div></div>
+</div>
+</section>
+<!-- PROJECT 5 -->
+<section class="project" id="p5">
+<aside class="project-side">
+<div class="project-number">05</div>
+<div class="project-brand"><strong>DENTI</strong></div>
+<h2 class="project-title">Dentifrice hydroxyapatite</h2>
+<p class="project-product">Dentifrice "DENTI” à base d’hydroxyapatite</p>
+<div class="project-tags"><span class="tag gold">Oral Care</span><span class="tag">PAP</span><span class="tag">Zinc Citrate</span></div>
+<div class="project-visual"><div class="visual-icon">DT</div><div class="visual-caption">Hydroxyapatite · 0% sensibilité</div></div>
+</aside>
+<div class="project-content">
+<div class="copy-block">
+<span class="copy-label">◎ AD COPY Hooks (H1 H4)</span>
+<div class="hooks">
+<div class="hook"><span class="hook-num">H1</span><p dir="auto">تعبتك صفورية سنيك و ريحة الفم و باللي استعملت des produits ما تبدّل شي؟</p></div>
+<div class="hook"><span class="hook-num">H2</span><p dir="auto">كانك تعاني من صفورية سنيك و مازلت تستعمل في dentifrice عادي، راك تضيع في وقتك و هاو علاش.</p></div>
+<div class="hook"><span class="hook-num">H3</span><p dir="auto">ما عادش تستعمل أي dentifrices كان تحب تتخلّص من صفورية سنين والشقوق .</p></div>
+<div class="hook"><span class="hook-num">H4</span><p dir="auto">أكبر غلطة تعملها كي تحب تبيّض سنينك، تستعمل dentifrice عادي و تستنّى résultat miracle.</p></div>
+</div>
+</div>
+<div class="copy-block">
+<span class="copy-label teal"> Body</span>
+<div class="body-text">
+<p dir="auto">كان تستعملle produit الغالط، تنجم تزيد تضرسنيك وتخسر برشا فلوس عند dentiste.</p>
+<p dir="auto">في بالك 90% من produits d’hygiène bucco dentaire يحتووا على des produits chimiques، أهمهم: peroxide, parabene, triclosan و sodium lauryl sulfate، اللي يسببوا des irritations، يقتلو les bonnes bactéries في الفم، يحكّو l’émail (الطبقة الخارجية للأسنان) وينحّيوه بالوقت، ويزيدوا في la sensibilité متاع السنين للبرد والسخانة...</p>
+<p dir="auto">احنا لقينالكم الحل avec</p>
+<p dir="auto">le produit miracle eli khdemna barcha ala tarkibto 100% naturelle w testina dans des laboratoires bech nkharjoulkom ce résultat مصادق عليها من قبل أطباء الأسنان و وزارة الصحة.</p>
+<p dir="auto">Dentifrice "DENTI” à base d’hydroxyapatite</p>
+<p dir="auto">المكوّن الطبيعي الموجود فل structure naturelle متاع السنين. يعمل على ترميم الشقوق والثقوب. يساعد على القضاء على la sensibilité des dents ضد البرد و السخانة. يخدم على تعديل الصفار في الاسنان باش يخلي الضحكة بيضاء من غير ما يضرّاللثة بفضل l’ingrédient star في عالم تبييض الاسنان “PAP”، بديل للـ peroxide الآمن اللي يعمل على تبييض السنين مع 0% sensibilité.</p>
+<p dir="auto">و اللي أهم من هذا الكل، يقاوم les bactéries و يمنع التسوس بمفعول “zinc citrate”، مادة معدنية طبيعية و آمنة برشا للاستعمال اليومي و يخليك ريحة فم fraîche et mentholée على طول النهار.</p>
+<p dir="auto">شوفو معانا des dizaines des messages اللي يوصلونا بعد استعمال Denti.</p>
+<div class="testimonial-placeholder">“show some testimonials”<br><span style="font-size:11px">or ask the ugc to share a photo of her\his teeth before she\he uses denti and after</span></div>
+<p dir="auto" style="margin-top:14px">و خاطرنا عنا ثقة فل la qualité du produit، شعارنا هو:</p>
+<p dir="auto">. client satisfait ou remboursé</p>
+</div>
+</div>
+<div class="copy-block"><div class="cta-box"><span class="cta-label">CTA (call to action)</span><p dir="auto">كان تحب تعدّي معانا commande و تكون من الـ10 الأوّلين اللي باش يتمتّعو بـ réduction40% sur le prix ، خلّيلنا les informations mte3ek فل site لتحت الـ vidéo.</p><p dir="auto" style="margin-top:8px">Livraison gratuite sur toute la Tunisie.</p></div></div>
+</div>
+</section>
+<!-- PROJECT 6 -->
+<section class="project" id="p6">
+<aside class="project-side">
+<div class="project-number">06</div>
+<div class="project-brand"><strong>Naturalis</strong></div>
+<h2 class="project-title">Sérum Anti Chute cheveux</h2>
+<p class="project-product">The product : Naturalis anti chute cheveux</p>
+<div class="project-tags"><span class="tag gold">Hair Care</span><span class="tag">Sans silicone</span><span class="tag">Vit B7·B3·B5</span></div>
+<div class="project-visual"><div class="visual-icon">NS</div><div class="visual-caption">Texture légère · Sans parabène</div></div>
+</aside>
+<div class="project-content">
+<div class="copy-block">
+<span class="copy-label">◎ Ad copy Hooks (H1 H4)</span>
+<div class="hooks">
+<div class="hook"><span class="hook-num">H1</span><p dir="auto">جرّبت shampoing anti chute، huiles و masques... أما مازلت تشوف في شعرك يطيح كل نهار أكثر، خاطرك ما بديتش من أصل للمشكلة.</p></div>
+<div class="hook"><span class="hook-num">H2</span><p dir="auto">تلحظ إلي شعرك ولا أخف، متقصف برشا، و باهت. ما تستناش حتى المشكلة تكبر.</p></div>
+<div class="hook"><span class="hook-num">H3</span><p dir="auto">كل مرّة تمشّط شعرك تلقاه طايح في كل بلاصة، المشكلة مش من شعرك برك أما من les racines اللي ضعفو.</p></div>
+<div class="hook"><span class="hook-num">H4</span><p dir="auto">أكبر غلطة يعملوها اللي عندهم chute de cheveux، يركّزو على la longueur و ينسّاو les racines.</p></div>
+</div>
+</div>
+<div class="copy-block">
+<span class="copy-label teal"> Body</span>
+<div class="body-text">
+<p dir="auto">تعطي لشعرك العناية اللازمة كل نهار، تستعمل des produits différents أما مازلت تلاحظ في شعر طايح في brosse, douche و على المخدة ؟</p>
+<p dir="auto">و اللي يقلّق أكثر مش شعر اللي تخسرو... أما الإحساس إنو شعرك قاعد يضعف، يخفّ و ما عادش كيف قبل.</p>
+<p dir="auto">و مع الوقت و مع كثرة التعرّض للحرارة متاع plaque , sèche cheveux، و chlore متاع piscine و البحر، يضعف أكثر، يفقد لمعته، يتكسّر و يولّي أكثر عرضة للتساقط.</p>
+<p dir="auto">و هوني برشا يغلطو: يبدّلو shampoing كل شهر، يجرّبو des masques و des huiles... يركّزو أكثر على الشعر من برا و ينسّاو l’environnement اللي يخلي الشعرة تكون أقوى: cuir chevelu et les racines.</p>
+<p dir="auto">هوني يجي دور Naturalis Sérum Anti Chute.</p>
+<p dir="auto">موش كان soin للمظهر متاع الشعرة... أما sérum مصمّم باش يعاون على revitalisation du cuir chevelu و تقوية الشعر اللي ولّى ضعيف، sans silicone et sans parabène، غني بـ vitamine B7, B3, B5 و collagène اللي يغذّيوالشعرة، يحميوها من les facteurs extérieurs، يعملو على علاج la fibre capillaire endommagée و يغذّيو le cuir chevelu من الأعماق.</p>
+<p dir="auto">avec une texture khfifa و سهلة للاستعمال، تتحطّ مباشرة على فروة الراس باش تكمّل routine mte3ek من غير ما تزيّتلك شعرك.</p>
+<p dir="auto">NATURALIS , avec une utilisation régulière , يعاون على تقوية les racines، يحسّن مظهر الشعرة الضعيفة و يعطي الشعرة لمعة و حيوية .</p>
+</div>
+</div>
+<div class="copy-block"><div class="cta-box"><span class="cta-label">CTA</span><p dir="auto">بدّل routine mte3ek اليوم مع Naturalis Sérum Anti Chute و أعطي لشعرك العناية اللي يستحقّها. و تمتّع بـ offre spéciale مدّتها 3 أيّام فقط: تاخو اللّولة و الثانية عليها réduction 50%.</p></div></div>
+</div>
+</section>
+</main>
+<script>
+ const input = document.getElementById('photoUpload');
+ const img = document.getElementById('photoImg');
+ const placeholder = document.getElementById('photoPlaceholder');
+ // Photo is already embedded as base64, no upload needed in clean version
+</script>
+
+</body></html>
